@@ -1,0 +1,7 @@
+{
+  "name": "Rodent Research India Facility Manager",
+  "description": "A comprehensive, fully automated animal facility management software for tracking production, mortality, feed, utilities, and breeding for research animals.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
